@@ -2,7 +2,7 @@
 
 [![Release](https://img.shields.io/github/v/release/laobaibaibai-maker/GalaxyFont?style=flat-square&color=1428A0)](https://github.com/laobaibaibai-maker/GalaxyFont/releases) [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](#download) [![APK](https://img.shields.io/badge/APK-34.4%20MB-lightgrey?style=flat-square)](#download) [![Root](https://img.shields.io/badge/Root%20%2F%20UID%201000-dual%20channel-FF6B00?style=flat-square)](#three-ways-to-change-the-font)
 
-![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/home.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/online-library.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/queue.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/root-tools.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/about.jpg)
+![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/home.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/online-library.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/share-library.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/queue.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/root-tools.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/about.jpg)
 
 ---
 
@@ -36,7 +36,7 @@ No login, no sign-up, no data collection.
 
 **Online library**
 
-- 400+ fonts, searchable by name, filterable by downloaded / not downloaded
+- 400+ fonts in the online library, 130+ in the shared library, searchable by name and filterable by downloaded / not downloaded
 - Download → preview → build → apply, one continuous flow
 - Font packages can be shared: send a built font to someone else and they can import it directly
 

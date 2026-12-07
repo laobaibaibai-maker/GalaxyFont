@@ -2,7 +2,7 @@
 
 [![Release](https://img.shields.io/github/v/release/laobaibaibai-maker/GalaxyFont?style=flat-square&color=1428A0)](https://github.com/laobaibaibai-maker/GalaxyFont/releases) [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](#下载) [![APK](https://img.shields.io/badge/APK-34.4%20MB-lightgrey?style=flat-square)](#下载) [![Root](https://img.shields.io/badge/Root%20%2F%20UID%201000-双通道-FF6B00?style=flat-square)](#三种换字方式)
 
-![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/home.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/online-library.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/queue.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/root-tools.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/about.jpg)
+![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/home.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/online-library.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/share-library.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/queue.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/root-tools.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/about.jpg)
 
 ---
 
@@ -36,7 +36,7 @@ Galaxy Font 是从 **App Freezer** 里单独拆出来的 App——大部分人�
 
 **在线字体库**
 
-- 库里有 400+ 个字体，直接搜名字、按「未下载 / 已下载」筛
+- 在线库 400+ 个字体、分享库 130+ 个，都能直接搜名字、按「未下载 / 已下载」筛
 - 在线下载 → 预览 → 制作 → 应用，一条链路走完
 - 支持分享字体包：做好的字体可以发给别人，对方导入即用
 
