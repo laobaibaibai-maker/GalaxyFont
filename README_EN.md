@@ -90,11 +90,11 @@ Grab the latest from [Releases](https://github.com/laobaibaibai-maker/GalaxyFont
 
 | Version | File | Size | Date |
 | --- | --- | --- | --- |
-| **2.7.6** | `FreezerFont-2.7.6.apk` | 34.4 MB | 2026-11-12 |
+| **2.7.6** | `GalaxyFont-2.7.6.apk` | 34.4 MB | 2026-11-12 |
 
 You'll need to allow "install from unknown sources". Android 8.0+ installs fine; in practice One UI 8.5 and newer on Samsung devices is recommended.
 
-Every earlier build is in [Releases](https://github.com/laobaibaibai-maker/GalaxyFont/releases) with its own notes (APK files keep the `FreezerFont` prefix; the app name and package ID are unchanged); the full per-version history is in [CHANGELOG.md](CHANGELOG.md) (Chinese).
+Every earlier build is in [Releases](https://github.com/laobaibaibai-maker/GalaxyFont/releases) with its own notes; the full per-version history is in [CHANGELOG.md](CHANGELOG.md) (Chinese).
 
 ## FAQ
 

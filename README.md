@@ -90,11 +90,11 @@ Galaxy Font 是从 **App Freezer** 里单独拆出来的 App——大部分人�
 
 | 版本 | 文件 | 大小 | 日期 |
 | --- | --- | --- | --- |
-| **2.7.6** | `FreezerFont-2.7.6.apk` | 34.4 MB | 2026-11-12 |
+| **2.7.6** | `GalaxyFont-2.7.6.apk` | 34.4 MB | 2026-11-12 |
 
 安装时需要允许「安装未知来源应用」。Android 8.0 及以上都能装，实际使用建议 One UI 8.5 以上的三星机型。
 
-历史版本全部在 [Releases](https://github.com/laobaibaibai-maker/GalaxyFont/releases) 里，每个版本带当时的更新说明（APK 文件名沿用 `FreezerFont` 前缀，App 名称与包名未改）；逐版改动汇总见 [CHANGELOG.md](CHANGELOG.md)。
+历史版本全部在 [Releases](https://github.com/laobaibaibai-maker/GalaxyFont/releases) 里，每个版本带当时的更新说明；逐版改动汇总见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 常见问题
 
