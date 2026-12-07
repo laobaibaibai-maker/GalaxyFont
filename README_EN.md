@@ -12,9 +12,9 @@ Root once to register, then never again — reboots and OTA updates are fine
 [![Root](https://img.shields.io/badge/Root%20%2F%20UID%201000-dual%20channel-FF6B00?style=flat-square)](#three-ways-to-change-the-font)
 ![Langs](https://img.shields.io/badge/EN·简体·繁體-3%20languages-4B8BBE?style=flat-square)
 
+<img src="docs/screenshots/share-library.jpg" width="15%" alt="Shared font library" />&nbsp;
 <img src="docs/screenshots/home.jpg" width="15%" alt="Installed fonts and channel switch" />&nbsp;
 <img src="docs/screenshots/online-library.jpg" width="15%" alt="Online font library" />&nbsp;
-<img src="docs/screenshots/share-library.jpg" width="15%" alt="Shared font library" />&nbsp;
 <img src="docs/screenshots/queue.jpg" width="15%" alt="Pending install list" />&nbsp;
 <img src="docs/screenshots/root-tools.jpg" width="15%" alt="Bundled temporary-root kit" />&nbsp;
 <img src="docs/screenshots/about.jpg" width="15%" alt="About" />

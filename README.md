@@ -12,9 +12,9 @@
 [![Root](https://img.shields.io/badge/Root%20%2F%20UID%201000-双通道-FF6B00?style=flat-square)](#三种换字方式)
 ![Langs](https://img.shields.io/badge/简体·繁體·English-三语-4B8BBE?style=flat-square)
 
+<img src="docs/screenshots/share-library.jpg" width="15%" alt="分享字体库" />&nbsp;
 <img src="docs/screenshots/home.jpg" width="15%" alt="已安装字体与换字方式切换" />&nbsp;
 <img src="docs/screenshots/online-library.jpg" width="15%" alt="在线字体库" />&nbsp;
-<img src="docs/screenshots/share-library.jpg" width="15%" alt="分享字体库" />&nbsp;
 <img src="docs/screenshots/queue.jpg" width="15%" alt="待安装列表" />&nbsp;
 <img src="docs/screenshots/root-tools.jpg" width="15%" alt="内置临时 Root 工具" />&nbsp;
 <img src="docs/screenshots/about.jpg" width="15%" alt="关于" />
