@@ -129,4 +129,4 @@ Galaxy Font 是从 **App Freezer** 里单独拆出来的 App——大部分人�
 - 临时 Root 方案来自 **KernelSU**、**DFRoot**、**GhostSam**（酷安 月遇從云）、**Samsung Root**（酷安 大尾巴狼＿）
 - 系统身份方案基于三星 `misc_policy` 接口
 
-作者：老白白 · [酷安](https://www.coolapk.com/u/laobaibaibai) · [小红书](https://www.xiaohongshu.com/user/profile/laobaibaibai)
+作者：老白白（酷安 / 小红书同名）

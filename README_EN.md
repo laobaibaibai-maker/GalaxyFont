@@ -129,4 +129,4 @@ Full terms in [DISCLAIMER.md](DISCLAIMER.md).
 - Temporary-root kits: **KernelSU**, **DFRoot**, **GhostSam** (Coolapk 月遇從云), **Samsung Root** (Coolapk 大尾巴狼＿)
 - System Identity is built on Samsung's `misc_policy` interface
 
-Author: 老白白 · [Coolapk](https://www.coolapk.com/u/laobaibaibai) · [Xiaohongshu](https://www.xiaohongshu.com/user/profile/laobaibaibai)
+Author: 老白白 (same name on Coolapk and Xiaohongshu)
