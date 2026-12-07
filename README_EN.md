@@ -1,8 +1,25 @@
-# Galaxy Font **Change the system font on your Samsung phone: download, build, apply — all in one app.** No root required · One UI 8.5 – 9.0 · Root and System Identity channels **English** · [简体中文](README.md)
+<div align="center">
 
-[![Release](https://img.shields.io/github/v/release/laobaibaibai-maker/GalaxyFont?style=flat-square&color=1428A0)](https://github.com/laobaibaibai-maker/GalaxyFont/releases) [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](#download) [![APK](https://img.shields.io/badge/APK-34.4%20MB-lightgrey?style=flat-square)](#download) [![Root](https://img.shields.io/badge/Root%20%2F%20UID%201000-dual%20channel-FF6B00?style=flat-square)](#three-ways-to-change-the-font)
+# Galaxy Font
 
-![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/home.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/online-library.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/share-library.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/queue.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/root-tools.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/about.jpg)
+**Change the system font on your Samsung phone: download, build, apply — all in one app.**
+
+Root once to register, then never again — reboots and OTA updates are fine
+
+[![Release](https://img.shields.io/github/v/release/laobaibaibai-maker/GalaxyFont?style=flat-square&color=1428A0)](https://github.com/laobaibaibai-maker/GalaxyFont/releases)
+[![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](#download)
+[![APK](https://img.shields.io/badge/APK-34.4%20MB-lightgrey?style=flat-square)](#download)
+[![Root](https://img.shields.io/badge/Root%20%2F%20UID%201000-dual%20channel-FF6B00?style=flat-square)](#three-ways-to-change-the-font)
+![Langs](https://img.shields.io/badge/EN·简体·繁體-3%20languages-4B8BBE?style=flat-square)
+
+<img src="docs/screenshots/home.jpg" width="15%" alt="Installed fonts and channel switch" />&nbsp;
+<img src="docs/screenshots/online-library.jpg" width="15%" alt="Online font library" />&nbsp;
+<img src="docs/screenshots/share-library.jpg" width="15%" alt="Shared font library" />&nbsp;
+<img src="docs/screenshots/queue.jpg" width="15%" alt="Pending install list" />&nbsp;
+<img src="docs/screenshots/root-tools.jpg" width="15%" alt="Bundled temporary-root kit" />&nbsp;
+<img src="docs/screenshots/about.jpg" width="15%" alt="About" />
+
+</div>
 
 ---
 
@@ -77,14 +94,30 @@ Grab the latest from [Releases](https://github.com/laobaibaibai-maker/GalaxyFont
 
 You'll need to allow "install from unknown sources". Android 8.0+ installs fine; in practice One UI 8.5 and newer on Samsung devices is recommended.
 
-Every earlier build is in [Releases](https://github.com/laobaibaibai-maker/GalaxyFont/releases) with its own notes; the full per-version history is in [CHANGELOG.md](CHANGELOG.md) (Chinese).
+Every earlier build is in [Releases](https://github.com/laobaibaibai-maker/GalaxyFont/releases) with its own notes (APK files keep the `FreezerFont` prefix; the app name and package ID are unchanged); the full per-version history is in [CHANGELOG.md](CHANGELOG.md) (Chinese).
+
+## FAQ
+
+**WeChat official-account pages still show the old font after applying?**
+Those pages read fonts inside their own rendering layer instead of the system path. Tick WeChat under "apps that must follow globally" — the app force-restarts it and the pages pick up the new font. A few Flutter-rendered pages simply can't be changed; that's expected.
+
+**It says "System Identity not acquired"?**
+That needs one temporary-root session: switch to "System Identity" on the main screen and tap "Acquire". Reboot as prompted after registration, and you won't need root for font changes again.
+
+**It booted into safe mode, or the font looks broken?**
+The host package receives a boot broadcast and restores the default font, clearing residue; one more manual reboot leaves the device clean. System Identity carries a very small chance of preventing boot, in which case only a factory reset recovers — so read the full risk notice before tapping "Acquire".
+
+**Should I restore the font before uninstalling?**
+Yes. Tap "Restore default" in the app first, then uninstall. Uninstalling directly leaves the system package registration and residue directories behind.
+
+**Does the font survive an OTA update?**
+System Identity does. Root mode may lose it if the update rewrites the font partition — just apply again.
 
 ## Notes
 
 - **Font changes touch the system font path**: Root mode writes to the mounted system font directory; System Identity goes through Samsung's own font interface. Neither modifies system partition files.
 - **System Identity edits system package records**: there is a very small chance it prevents boot, in which case only a factory reset recovers. A full risk notice is shown before "Acquire".
-- **Not every app follows**: apps that render text with their own engine and read the system font config directly (some Flutter pages) won't follow. That's expected.
-- **Safe mode auto-recovery**: on a safe-mode boot the host package restores the default font and clears residue. It's a safety net, not magic — one more reboot is still needed afterwards.
+- **Safe-mode recovery is a safety net, not magic**: one more reboot is still needed afterwards.
 - **Everything stays local**: fonts, settings, and logs live on the device. A log is sent only when you tap "Upload log", and it contains the log text plus the sentence you typed.
 
 ## Changelog

@@ -1,8 +1,25 @@
-# Galaxy Font **给三星手机换字体：下载、制作、应用，一次做完。** 免 Root 也能用 · 支持 One UI 8.5 – 9.0 · Root / 系统身份双通道 **简体中文** · [English](README_EN.md)
+<div align="center">
 
-[![Release](https://img.shields.io/github/v/release/laobaibaibai-maker/GalaxyFont?style=flat-square&color=1428A0)](https://github.com/laobaibaibai-maker/GalaxyFont/releases) [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](#下载) [![APK](https://img.shields.io/badge/APK-34.4%20MB-lightgrey?style=flat-square)](#下载) [![Root](https://img.shields.io/badge/Root%20%2F%20UID%201000-双通道-FF6B00?style=flat-square)](#三种换字方式)
+# Galaxy Font
 
-![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/home.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/online-library.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/share-library.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/queue.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/root-tools.jpg) ![](https://raw.githubusercontent.com/laobaibaibai-maker/GalaxyFont/main/docs/screenshots/about.jpg)
+**给三星手机换字体：下载、制作、应用，一次做完。**
+
+一次临时 Root 完成登记，之后重启、OTA 都不用再 root
+
+[![Release](https://img.shields.io/github/v/release/laobaibaibai-maker/GalaxyFont?style=flat-square&color=1428A0)](https://github.com/laobaibaibai-maker/GalaxyFont/releases)
+[![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](#下载)
+[![APK](https://img.shields.io/badge/APK-34.4%20MB-lightgrey?style=flat-square)](#下载)
+[![Root](https://img.shields.io/badge/Root%20%2F%20UID%201000-双通道-FF6B00?style=flat-square)](#三种换字方式)
+![Langs](https://img.shields.io/badge/简体·繁體·English-三语-4B8BBE?style=flat-square)
+
+<img src="docs/screenshots/home.jpg" width="15%" alt="已安装字体与换字方式切换" />&nbsp;
+<img src="docs/screenshots/online-library.jpg" width="15%" alt="在线字体库" />&nbsp;
+<img src="docs/screenshots/share-library.jpg" width="15%" alt="分享字体库" />&nbsp;
+<img src="docs/screenshots/queue.jpg" width="15%" alt="待安装列表" />&nbsp;
+<img src="docs/screenshots/root-tools.jpg" width="15%" alt="内置临时 Root 工具" />&nbsp;
+<img src="docs/screenshots/about.jpg" width="15%" alt="关于" />
+
+</div>
 
 ---
 
@@ -77,14 +94,30 @@ Galaxy Font 是从 **App Freezer** 里单独拆出来的 App——大部分人�
 
 安装时需要允许「安装未知来源应用」。Android 8.0 及以上都能装，实际使用建议 One UI 8.5 以上的三星机型。
 
-历史版本全部在 [Releases](https://github.com/laobaibaibai-maker/GalaxyFont/releases) 里，每个版本带当时的更新说明；逐版改动汇总见 [CHANGELOG.md](CHANGELOG.md)。
+历史版本全部在 [Releases](https://github.com/laobaibaibai-maker/GalaxyFont/releases) 里，每个版本带当时的更新说明（APK 文件名沿用 `FreezerFont` 前缀，App 名称与包名未改）；逐版改动汇总见 [CHANGELOG.md](CHANGELOG.md)。
+
+## 常见问题
+
+**换完字体，微信里的公众号 / 服务号还是旧字体？**
+这类页面在自己的渲染层里读字体，不走系统那套。去「全局生效的 App」勾上微信，App 会自动强杀，重进就跟着变了。极少数用 Flutter 渲染的页面改不动，属正常现象。
+
+**提示「未获取系统身份」怎么办？**
+需要一次临时 root：主界面切到「系统身份」，点「获取」。登记完成后按提示重启，之后换字就不再需要 root 了。
+
+**开机进了安全模式，或者字体显示异常？**
+宿主包会在开机时收到广播，自动恢复默认字体并清理残留，之后手动重启一次就彻底干净。系统身份方案有极小概率导致无法开机，届时只能恢复出厂——所以点「获取」前先把风险说明看完。
+
+**卸载 App 之前要先还原字体吗？**
+要。先在 App 里点「恢复默认」，再卸载。直接卸载会留下系统包登记信息和残留目录，得手动收拾。
+
+**OTA 升级之后字体还在吗？**
+系统身份模式不受影响。Root 模式如果系统更新重写了字体分区，重新应用一次即可。
 
 ## 几个说明
 
 - **换字体要动系统字体目录**：Root 模式写的是 `/system` 挂载的字体，系统身份模式走的是三星自己的字体接口，两条路都不需要改系统分区文件。
 - **系统身份会改系统包登记数据**：极小概率导致无法开机，届时只能恢复出厂。点「获取」前会弹一次完整风险说明，看完再决定。
-- **不是所有 App 都跟随**：用自己渲染引擎直接读系统字体配置的 App（部分 Flutter 页面）不跟随，属正常现象。
-- **安全模式自动恢复**：进安全模式时宿主包会收到开机广播，把字体恢复成默认并清掉残留。这是兜底，不是万能的——恢复后仍需重启一次才彻底干净。
+- **安全模式自动恢复是兜底，不是万能的**：恢复后仍需重启一次才彻底干净。
 - **数据都在本地**：字体、配置、日志都存本机。只有你主动点「上传日志」时才发一次，内容是日志文本 + 一句你写的描述。
 
 ## 更新记录
